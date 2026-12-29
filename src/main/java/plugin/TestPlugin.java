@@ -1,9 +1,7 @@
 package plugin;
 
-import dev.azurite.libs.AzuriteLibs;
-import org.bukkit.Bukkit;
+import dev.azurite.AzuriteLibs;
 import org.bukkit.plugin.java.JavaPlugin;
-import plugin.listener.TestListener;
 
 /**
  * Copyright (c) 2026. Keano
